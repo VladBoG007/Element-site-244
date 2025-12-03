@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+}
+body{
+	background: #222;
+	cursor: none;
+}
+.content{
+	position: relative;
+	padding: 50px;
+}
+.content h2{
+	color: #fff;
+	font-size: 4em;
+}
+.content p{
+	color: #555;
+	font-size: 1.25em;
+}
+#circleIndicator{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100px;
+	height: 100px;
+	pointer-events: none;
+	transform: translate(-50%, -50%);
+	z-index: 1000;
+}
